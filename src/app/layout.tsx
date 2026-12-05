@@ -108,14 +108,6 @@ export const metadata: Metadata = {
   verification: {
     google: GOOGLE_SITE_VERIFICATION,
   },
-  icons: {
-    icon: [
-      { url: "/images/site_logo.svg", type: "image/svg+xml" },
-      { url: "/images/site_logo.webp", type: "image/png" },
-    ],
-    shortcut: "/images/site_logo.webp",
-    apple: "/images/site_logo.webp",
-  },
 };
 
 export default function RootLayout({

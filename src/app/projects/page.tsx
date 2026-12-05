@@ -8,7 +8,6 @@ export const metadata: Metadata = buildMetadata({
   title: "Luxury Residential Projects in Dhaka",
   description:
     "Explore ongoing and ready luxury apartment projects by Avenue Constructions Ltd in Bashundhara R/A, Gulshan, and prime residential zones in Dhaka.",
-  ogImage: "/images/projects/avenue-md-heights/avenue-md-heights-project.webp",
 });
 
 export default function ProjectsPage() {

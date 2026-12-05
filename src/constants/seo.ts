@@ -67,8 +67,9 @@ export const HEADQUARTERS_GEO = {
   longitude: "90.4125",
 };
 
-export const OG_IMAGE_PATH =
-  "/images/projects/avenue-ahsan-palace/avenue-ahsan-palace-project.webp";
+export const SITE_LOGO_PATH = "/images/avenue-constructions-logo.webp";
+export const APP_ICON_PATH = "/images/avenue-icon";
+export const OG_IMAGE_PATH = "/images/avenue-constructions-share.jpg";
 export const OG_IMAGE_WIDTH = 1200;
 export const OG_IMAGE_HEIGHT = 630;
 

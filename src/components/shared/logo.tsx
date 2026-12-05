@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "motion/react";
+import { SITE_LOGO_PATH } from "@/constants/seo";
 
 export function Logo() {
   return (
@@ -18,12 +19,12 @@ export function Logo() {
         className="relative h-11 md:h-12 w-auto shrink-0 flex items-center"
       >
         <Image
-          src="/images/site_logo_v2.webp"
+          src={SITE_LOGO_PATH}
           alt="Avenue Constructions Limited"
-          width={180}
-          height={60}
+          width={1024}
+          height={1024}
           priority
-          sizes="(max-width: 768px) 140px, 180px"
+          sizes="(max-width: 768px) 44px, 48px"
           className="h-full w-auto object-contain transition-opacity duration-300 group-hover:opacity-90"
         />
       </motion.div>

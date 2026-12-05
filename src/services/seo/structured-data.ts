@@ -1,6 +1,7 @@
 import {
   SITE_URL,
   SITE_NAME,
+  SITE_LOGO_PATH,
   SITE_DESCRIPTION,
   AUTHOR_EMAIL,
   AUTHOR_PHONES,
@@ -34,7 +35,7 @@ export function realEstateAgentJsonLd(): JsonLd {
       "Avenue Construction Ltd",
     ],
     url: SITE_URL,
-    logo: `${SITE_URL}/images/site_logo.webp`,
+    logo: `${SITE_URL}${SITE_LOGO_PATH}`,
     image: `${SITE_URL}/images/projects/avenue-ahsan-palace/avenue-ahsan-palace-project.webp`,
     description: SITE_DESCRIPTION,
     email: AUTHOR_EMAIL,

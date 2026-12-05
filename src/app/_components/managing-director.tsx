@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "motion/react";
 import { MapPin, Phone, Mail, ArrowRight, ShieldCheck, Scale } from "lucide-react";
+import { SITE_LOGO_PATH } from "@/constants/seo";
 
 export function ManagingDirector() {
   return (
@@ -27,7 +28,7 @@ export function ManagingDirector() {
             <div className="flex items-center gap-4">
               <div className="relative size-14 shrink-0 rounded-2xl overflow-hidden bg-linen-cream/50 p-2 shadow-2xs">
                 <Image
-                  src="/images/avenue-constructions-logo.webp"
+                  src={SITE_LOGO_PATH}
                   alt="Avenue Constructions Limited Logo"
                   fill
                   sizes="56px"

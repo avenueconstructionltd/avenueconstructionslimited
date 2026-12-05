@@ -43,8 +43,9 @@ export function buildMetadata(route: RouteDescriptor): Metadata {
       images: [
         {
           url: ogImageUrl,
-          width: OG_IMAGE_WIDTH,
-          height: OG_IMAGE_HEIGHT,
+          ...(route.ogImage
+            ? {}
+            : { width: OG_IMAGE_WIDTH, height: OG_IMAGE_HEIGHT }),
           alt: `${route.title} - ${SITE_NAME}`,
         },
       ],
