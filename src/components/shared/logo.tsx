@@ -10,7 +10,7 @@ export function Logo() {
     <Link
       href="/"
       aria-label="Avenue Constructions Limited Logo"
-      className="inline-flex items-center focus:outline-hidden group"
+      className="group inline-flex w-fit items-center rounded-full mix-blend-multiply focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-graphite-ink"
     >
       <motion.div
         whileHover={{ scale: 1.03 }}
